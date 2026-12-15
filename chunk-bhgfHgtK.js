@@ -1,0 +1,1 @@
+var o=[{path:``,loadComponent:()=>import(`./chunk-Du9lmUYt.js`).then(t=>t.ActivityComponent)}];export{o as routes};

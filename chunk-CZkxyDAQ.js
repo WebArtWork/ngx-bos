@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-BcAJFP-e.js`).then(o=>o.CustomersComponent)}];export{t as routes};
